@@ -14,7 +14,7 @@
 * Andrew Lock, [Why isn't my session state working in ASP.NET Core? Session state, GDPR, and non-essential cookies](https://andrewlock.net/session-state-gdpr-and-non-essential-cookies/)
 * Philly.NET user group
   * 3/15/2019 [What's happening with Visual Studio 2019?](https://www.meetup.com/Philly-NET/events/257718152/)
-  * All Philly.NET Meetups are streamed live on Mixer: [https://mixer.com/phillydotnet] (https://mixer.com/phillydotnet)
+  * All Philly.NET Meetups are streamed live on Mixer: [https://mixer.com/phillydotnet](https://mixer.com/phillydotnet)
   * All meetups are recorded and appear on our YouTube channel at [https://youtube.com/phillydotnet](https://youtube.com/phillydotnet)
 * Peter Vogel, [Navigating in Blazor](https://visualstudiomagazine.com/articles/2019/02/01/navigating-in-blazor.aspx)
 * Jeremy Lindsay, [Using async/await and Task.WhenAll to improve the overall speed of your C# code](https://jeremylindsayni.wordpress.com/2019/03/11/using-async-await-and-task-whenall-to-improve-the-overall-speed-of-your-c-code/) (It shows how to run multiple asynchronous calls in parallel: not put `await` on each function, but use `await Task.WhenAll`. Also nice is the use of `Stopwatch` to record execution time; I also like `Task.Delay`)
