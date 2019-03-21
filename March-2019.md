@@ -66,7 +66,7 @@
 * Paul Sherman, [How Single-Page Applications Work](https://medium.com/@pshrmn/demystifying-single-page-applications-3068d0555d46)
 * Scott Hunder, [Starting the .NET Open Source Revolution](https://medium.com/microsoft-open-source-stories/starting-the-net-open-source-revolution-e0268b02ac8a)
 * Peter Vogel, [Creating Web Pages with Blazor: The Basics](https://visualstudiomagazine.com/articles/2018/12/01/creating-web-pages-with-blazor.aspx)
-  * [Blazor Data Binding|https://learn-blazor.com/pages/data-binding/]
+  * [Blazor Data Binding](https://learn-blazor.com/pages/data-binding/)
   * [6 Best Blazor Components Libraries (November 2018)](https://www.samprof.com/2018/11/04/best-blazor-components)
   * [BlazorStrap](https://chanan.github.io/BlazorStrap/)
   * [Use JWT in Blazor](https://stackoverflow.com/questions/52693325/jwt-doesnt-get-stored-in-asp-net-core-with-blazor)
