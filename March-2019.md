@@ -1,3 +1,6 @@
+* Shahed Chowdhuri, [Logging in ASP .NET Core](https://wakeupandcode.com/logging-in-asp-net-core/)
+* Nosa Obaseki, [Vuex—The Deep Dive](https://www.telerik.com/blogs/vuex-the-deep-dive)
+* Scott Hanselman, [What is Blazor and what is Razor Components?](https://www.hanselman.com/blog/WhatIsBlazorAndWhatIsRazorComponents.aspx) (Blazor is the client-side hosting model for Razor Components)
 * Andrew Evans, [How to Start Flying with Angular and NgRx](https://blog.angularindepth.com/how-to-start-flying-with-angular-and-ngrx-b18e84d444aa)
 * [Create and use Razor Components](https://docs.microsoft.com/en-us/aspnet/core/razor-components/components?view=aspnetcore-3.0)
 * Ibrahim Šuta, [ASP.NET Core SignalR Introduction](https://codingblast.com/asp-net-core-signalr/) (History of SingalR)
