@@ -1,3 +1,4 @@
+* Christian Nagel, [Hosting DI Container with .NET Core 3.0](https://csharp.christiannagel.com/2019/03/26/usinghost/)
 * Shahed Chowdhuri, [Logging in ASP .NET Core](https://wakeupandcode.com/logging-in-asp-net-core/)
 * Nosa Obaseki, [Vuex—The Deep Dive](https://www.telerik.com/blogs/vuex-the-deep-dive)
 * Scott Hanselman, [What is Blazor and what is Razor Components?](https://www.hanselman.com/blog/WhatIsBlazorAndWhatIsRazorComponents.aspx) (Blazor is the client-side hosting model for Razor Components)
