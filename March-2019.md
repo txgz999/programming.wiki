@@ -1,3 +1,4 @@
+* Christian Nwamba, [Building a Food Store using Redux and Angular](https://www.telerik.com/blogs/building-a-food-store-using-redux-and-angular)
 * Scott Sauber, [Blazor: Implementing Client Side Search As You Type Using bind-value-oninput](https://scottsauber.com/2019/03/25/blazor-implementing-client-side-search-as-you-type-using-bind-value-oninput/)
 * Christian Nagel, [Hosting DI Container with .NET Core 3.0](https://csharp.christiannagel.com/2019/03/26/usinghost/)
 * Shahed Chowdhuri, [Logging in ASP .NET Core](https://wakeupandcode.com/logging-in-asp-net-core/)
