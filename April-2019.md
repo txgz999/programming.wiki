@@ -1,0 +1,1 @@
+* Christian Nagel, [Choosing the right ASP.NET Core technology](https://csharp.christiannagel.com/2019/04/03/choosing-the-right-asp-net-core-technology/)
