@@ -1,1 +1,2 @@
 * Christian Nagel, [Choosing the right ASP.NET Core technology](https://csharp.christiannagel.com/2019/04/03/choosing-the-right-asp-net-core-technology/)
+* Shahed Chowdhuri, [Middleware in ASP .NET Core](https://wakeupandcode.com/middleware-in-asp-net-core/)
