@@ -1,3 +1,4 @@
+* Shawn Wildermuth, [Using Vue CLI Inside an ASP.NET Core Project](https://wildermuth.com/2019/04/08/Using-Vue-CLI-Inside-an-ASP-NET-Core-Project)
 * Christian Nwamba, [Managing State Using RxJS Subjects in Angular Applications](https://www.telerik.com/blogs/managing-state-using-rxjs-subjects-in-angular-applications)
 * Michael Washington, [Google Email Viewer in Server Side Blazor](http://lightswitchhelpwebsite.com/Blog/tabid/61/EntryId/4326/Google-Email-Viewer-in-Server-Side-Blazor.aspx)
 * Christian Nagel, [Choosing the right ASP.NET Core technology](https://csharp.christiannagel.com/2019/04/03/choosing-the-right-asp-net-core-technology/)
