@@ -1,3 +1,4 @@
+* [Visual Studio 2019 Launch: Not your average keynote](https://www.youtube.com/watch?v=DANLUUIUrcM&list=PLLPmfQOWse5Gr4pMcyFmwHW-hDUWmbT6B)
 * Shawn Wildermuth, [Using Vue CLI Inside an ASP.NET Core Project](https://wildermuth.com/2019/04/08/Using-Vue-CLI-Inside-an-ASP-NET-Core-Project)
 * Christian Nwamba, [Managing State Using RxJS Subjects in Angular Applications](https://www.telerik.com/blogs/managing-state-using-rxjs-subjects-in-angular-applications)
 * Michael Washington, [Google Email Viewer in Server Side Blazor](http://lightswitchhelpwebsite.com/Blog/tabid/61/EntryId/4326/Google-Email-Viewer-in-Server-Side-Blazor.aspx)
