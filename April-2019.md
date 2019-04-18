@@ -1,3 +1,5 @@
+* Nosa Obaseki, [Authentication in Frontend Applications](https://www.telerik.com/blogs/authentication-in-frontend-applications)
+* Mike Brind, [Razor Pages: the Natural Successor to Web Forms](https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms)
 * Matthias Meier, [How to RxJS in Angular](https://blog.angularindepth.com/how-to-rxjs-in-angular-1037908e82a5)
 * [Visual Studio 2019 Launch: Not your average keynote](https://www.youtube.com/watch?v=DANLUUIUrcM&list=PLLPmfQOWse5Gr4pMcyFmwHW-hDUWmbT6B)
 * Shawn Wildermuth, [Using Vue CLI Inside an ASP.NET Core Project](https://wildermuth.com/2019/04/08/Using-Vue-CLI-Inside-an-ASP-NET-Core-Project)
