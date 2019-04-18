@@ -1,3 +1,4 @@
+* Jeff Putz, [No! You don't need to use ASP.NET Identity!](https://weblogs.asp.net/jeff/no-you-don-t-need-to-use-asp-net-identity)
 * Nosa Obaseki, [Authentication in Frontend Applications](https://www.telerik.com/blogs/authentication-in-frontend-applications)
 * Mike Brind, [Razor Pages: the Natural Successor to Web Forms](https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms)
 * Matthias Meier, [How to RxJS in Angular](https://blog.angularindepth.com/how-to-rxjs-in-angular-1037908e82a5)
