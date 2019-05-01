@@ -1,4 +1,7 @@
+* Peter Vogal, [Blazor on the Server: The Good and the Unfortunate](https://visualstudiomagazine.com/articles/2019/04/01/razor-components.aspx)
+* Kirill Shirinkin, [How and Why We Moved to Vue.js](https://dzone.com/articles/how-and-why-mkdev-moved-to-vuejs)
 * Daniel Jimenez Garcia, [The History of ASP.NET – Part I](https://www.dotnetcurry.com/aspnet/1492/aspnet-history-part-1)
+  * [The History of ASP.NET – Part II (Covers ASP.NET MVC)](https://www.dotnetcurry.com/aspnet/1493/aspnet-history-part-2-mvc)
 * Dino Esposito, [ASP.NET Core 3.0 Configuration Factsheet](https://www.red-gate.com/simple-talk/dotnet/net-development/asp-net-core-3-0-configuration-factsheet/)
 * Julio Sampaio, [Building an AngularJS Application with ASP.NET Core](https://www.red-gate.com/simple-talk/dotnet/net-development/building-an-angularjs-application-with-asp-net-core/)
 * Konrad Müller, [Create Progressive Web Apps with .NET using Blazor](https://medium.com/@k.l.mueller/create-progressive-web-apps-with-net-using-blazor-6aa719e38000)
