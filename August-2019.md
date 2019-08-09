@@ -1,1 +1,2 @@
+* Rick Strahl, [Creating a custom HttpInterceptor to handle 'withCredentials' in Angular 6+](https://weblog.west-wind.com/posts/2019/Apr/07/Creating-a-custom-HttpInterceptor-to-handle-withCredentials)
 * Jean-Christophe Baey, [Authentication in SPA (ReactJS and VueJS) the right way](https://medium.com/@jcbaey/authentication-in-spa-reactjs-and-vuejs-the-right-way-e4a9ac5cd9a3)
