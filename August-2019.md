@@ -1,2 +1,6 @@
+* Sourabh Shirhatti, [ASP.NET Core and Blazor updates in .NET Core 3.0 Preview 8](https://devblogs.microsoft.com/aspnet/asp-net-core-and-blazor-updates-in-net-core-3-0-preview-8/)
+* Beau Carnes, [Use Angular Material to add modern UI components to your Angular projects](https://www.freecodecamp.org/news/angular-material-course/)
+* Viorel-Alexandru, [How to take an HTTP trace from the client](https://techcommunity.microsoft.com/t5/IIS-Support-Blog/How-to-take-an-HTTP-trace-from-the-client/ba-p/799618)
+* Aaron Stannard, [How to Use GitHub Professionally](https://petabridge.com/blog/use-github-professionally/)
 * Rick Strahl, [Creating a custom HttpInterceptor to handle 'withCredentials' in Angular 6+](https://weblog.west-wind.com/posts/2019/Apr/07/Creating-a-custom-HttpInterceptor-to-handle-withCredentials)
 * Jean-Christophe Baey, [Authentication in SPA (ReactJS and VueJS) the right way](https://medium.com/@jcbaey/authentication-in-spa-reactjs-and-vuejs-the-right-way-e4a9ac5cd9a3)
