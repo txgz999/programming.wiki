@@ -1,3 +1,8 @@
+* Michael Karén, [How to Build a Component Library with Angular and Storybook](https://blog.angularindepth.com/how-to-build-a-component-library-with-angular-and-storybook-718278ab976)
+* Daniel Hilgarth, [A Start-To-Finish Guide to Docker for .NET](https://stackify.com/a-start-to-finish-guide-to-docker-for-net/)
+* Shawn Wildermuth, [My First Look at ASP.NET Core 3.0](https://wildermuth.com/2019/08/19/My-First-Look-at-ASP-NET-Core-3-0)
+* Burke Holland, [Please, everyone, put your entire development environment in Github](https://www.freecodecamp.org/news/put-your-dev-env-in-github/)
+* [Philly.Net Code Camp 2019.2](http://phillydotnet.org/2019-2-sessions.html) 10/19 (Registration begins on 09/21)
 * Sourabh Shirhatti, [ASP.NET Core and Blazor updates in .NET Core 3.0 Preview 8](https://devblogs.microsoft.com/aspnet/asp-net-core-and-blazor-updates-in-net-core-3-0-preview-8/)
 * Beau Carnes, [Use Angular Material to add modern UI components to your Angular projects](https://www.freecodecamp.org/news/angular-material-course/)
 * Viorel-Alexandru, [How to take an HTTP trace from the client](https://techcommunity.microsoft.com/t5/IIS-Support-Blog/How-to-take-an-HTTP-trace-from-the-client/ba-p/799618)
