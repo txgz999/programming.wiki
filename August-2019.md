@@ -1,3 +1,5 @@
+* Rupesh Mishra, [Debouncing and Throttling in JavaScript](https://www.telerik.com/blogs/debouncing-and-throttling-in-javascript)
+* Derek Comartin, [.NET Core Background Services](https://www.telerik.com/blogs/.net-core-background-services)
 * Michael Karén, [How to Build a Component Library with Angular and Storybook](https://blog.angularindepth.com/how-to-build-a-component-library-with-angular-and-storybook-718278ab976)
 * Daniel Hilgarth, [A Start-To-Finish Guide to Docker for .NET](https://stackify.com/a-start-to-finish-guide-to-docker-for-net/)
 * Shawn Wildermuth, [My First Look at ASP.NET Core 3.0](https://wildermuth.com/2019/08/19/My-First-Look-at-ASP-NET-Core-3-0)
