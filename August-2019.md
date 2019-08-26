@@ -1,3 +1,4 @@
+* Ryan Chenkie, [Angular Authentication: Using Route Guards](https://medium.com/@ryanchenkie_40935/angular-authentication-using-route-guards-bf7a4ca13ae3)
 * Rupesh Mishra, [Debouncing and Throttling in JavaScript](https://www.telerik.com/blogs/debouncing-and-throttling-in-javascript)
 * Derek Comartin, [.NET Core Background Services](https://www.telerik.com/blogs/.net-core-background-services)
 * Michael Karén, [How to Build a Component Library with Angular and Storybook](https://blog.angularindepth.com/how-to-build-a-component-library-with-angular-and-storybook-718278ab976)
