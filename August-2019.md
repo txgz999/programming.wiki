@@ -1,3 +1,12 @@
+
+* Sam Redmond, [Why you should choose Angular for your next front-end project](https://medium.com/@sredmond/why-you-should-choose-angular-for-your-next-front-end-project-d4dffbae8b07)
+* Charlie Greenman, [Preloading Modules in Angular](https://medium.com/razroo/preloading-modules-in-angular-f670f9df5269)
+* Minko Gechev, [Angular Tools for High Performance](https://blog.angular.io/angular-tools-for-high-performance-6e10fb9a0f4a)
+* Alexey Zuev, [Angular: show loading indicator when obs$ async is not yet resolved](https://blog.angularindepth.com/angular-show-loading-indicator-when-obs-async-is-not-yet-resolved-9d8e5497dd8)
+* Heather Downing, [5 Minute Serverless Functions in Azure without an IDE](https://developer.okta.com/blog/2019/08/27/five-minutes-serverless-functions-azure)
+* Andrew Lock, [Exploring the new project file, Program.cs, and the generic host in ASP.NET Core 3](https://andrewlock.net/exploring-the-new-project-file-program-and-the-generic-host-in-asp-net-core-3/)
+* Christian Nagel, [Blazor – on the server or on the client](https://csharp.christiannagel.com/2019/08/27/blazorserverandclient/)
+* Adrian Hajdin, [How to Write Clean Code: an Overview of JavaScript Best Practices and Coding Conventions](https://www.freecodecamp.org/news/javascript-naming-convention/)
 * Ryan Chenkie, [Angular Authentication: Using Route Guards](https://medium.com/@ryanchenkie_40935/angular-authentication-using-route-guards-bf7a4ca13ae3)
 * Rupesh Mishra, [Debouncing and Throttling in JavaScript](https://www.telerik.com/blogs/debouncing-and-throttling-in-javascript)
 * Derek Comartin, [.NET Core Background Services](https://www.telerik.com/blogs/.net-core-background-services)
