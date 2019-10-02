@@ -1,4 +1,3 @@
-* Cody Beyer, [Visual Studio for Mac: Top Features of the New Editor](https://devblogs.microsoft.com/visualstudio/visual-studio-for-mac-top-features-of-the-new-editor/)
 * [.NET Conf 2019 on Youtube](https://www.youtube.com/playlist?list=PLReL099Y5nRd04p81Q7p5TtyjCrj9tz1t)
 * Leonardo Maldonad, [Understanding Server-Side Rendering](https://www.telerik.com/blogs/understanding-server-side-rendering) 
 * Gunnar Peipman, [All about IDisposal](https://gunnarpeipman.com/csharp-idisposable/) 
