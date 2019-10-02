@@ -1,0 +1,1 @@
+* Cody Beyer, [Visual Studio for Mac: Top Features of the New Editor](https://devblogs.microsoft.com/visualstudio/visual-studio-for-mac-top-features-of-the-new-editor/)
