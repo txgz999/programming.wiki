@@ -1,3 +1,5 @@
+* Pedro Félix, [OAuth 2.0 and PKCE](https://blog.pedrofelix.org/2016/02/15/oauth-2-0-and-pkce/) (explains PKCE well)
+* Aaron Parecki, [OAuth 2 Simplified](https://aaronparecki.com/oauth-2-simplified/)
 * Jason Robert, [Secure Your SPA with Authorization Code Flow with PKCE](https://espressocoder.com/2019/10/28/secure-your-spa-with-authorization-code-flow-with-pkce/)
 * Evgueni Tsygankov, [Angular & ASP.NET Core 3.0 - Deep Dive](https://www.infoq.com/articles/Angular-Core-3/)
 * Viorel-Alexandru, [Troubleshooting IIS apps: one structured approach](https://techcommunity.microsoft.com/t5/IIS-Support-Blog/Troubleshooting-IIS-apps-one-structured-approach/ba-p/952027)
