@@ -1,3 +1,6 @@
+* Charlie Greenman, [Introduction to RxJS — The RxJS Airplane](https://medium.com/razroo/introduction-to-rxjs-the-rxjs-airplane-24e932072775)
+* Damien Bowden, [User claims in ASP.NET Core using OpenID Connect Authentication](https://damienbod.com/2019/11/01/user-claims-in-asp-net-core-using-openid-connect-authentication/)
+* Davide Mauri, [10 Reasons why Azure SQL is the Best Database for Developers](https://techcommunity.microsoft.com/t5/Azure-SQL-Database/10-Reasons-why-Azure-SQL-is-the-Best-Database-for-Developers/ba-p/969055)
 * Pedro Félix, [OAuth 2.0 and PKCE](https://blog.pedrofelix.org/2016/02/15/oauth-2-0-and-pkce/) (explains PKCE well)
 * Aaron Parecki, [OAuth 2 Simplified](https://aaronparecki.com/oauth-2-simplified/)
 * Jason Robert, [Secure Your SPA with Authorization Code Flow with PKCE](https://espressocoder.com/2019/10/28/secure-your-spa-with-authorization-code-flow-with-pkce/)
