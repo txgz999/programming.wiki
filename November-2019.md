@@ -1,0 +1,5 @@
+* M.V. Thanoshan, [The beginner’s guide to Git & GitHub](https://www.freecodecamp.org/news/the-beginners-guide-to-git-github/)
+* Max Pekarsky, [Let’s Get Graphic: A Few Ways To Draw On The Web](https://stackoverflow.blog/2019/11/06/lets-get-graphic-a-few-ways-to-draw-on-the-web/)
+* Tim Deschryver, [Google Maps is now an Angular component](https://blog.angularindepth.com/google-maps-is-now-an-angular-component-821ec61d2a0)
+* Nedim, [Anti-forgery token and anti-forgery cookie related issues](https://techcommunity.microsoft.com/t5/IIS-Support-Blog/Anti-forgery-token-and-anti-forgery-cookie-related-issues/ba-p/984870)
+* Steve Sanderson, [Exploring lighter alternatives to Electron for hosting a Blazor desktop app](https://blog.stevensanderson.com/2019/11/01/exploring-lighter-alternatives-to-electron-for-hosting-a-blazor-desktop-app/) (Electron provides a way to build desktop apps using web technologies (HTML+CSS+JS).)
