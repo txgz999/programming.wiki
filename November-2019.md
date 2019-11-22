@@ -1,3 +1,6 @@
+* Matthew MacDonald, [A Weekend with Blazor: Running C# in the Web Browser](https://medium.com/young-coder/a-weekend-with-blazor-running-c-in-the-web-browser-6b9439704418)
+* Aaron Gustafson, [Request with Intent: Caching Strategies in the Age of PWAs](https://alistapart.com/article/request-with-intent-caching-strategies-in-the-age-of-pwas/)
+* Erxk Verduin, [Angular Mastery: NgClass & NgStyle](https://blog.angularindepth.com/angular-mastery-ngclass-ngstyle-e972dd580889)
 * Changhui Xu, [Options Pattern in .NET Core](https://codeburst.io/options-pattern-in-net-core-a50285aeb18d)
 * Angular, [Attribute Directives](https://angular.io/guide/attribute-directives)
 * Rick Strahl, [Creating Angular Synchronous and Asynchronous Validators for Template Validation](https://weblog.west-wind.com/posts/2019/Nov/18/Creating-Angular-Synchronous-and-Asynchronous-Validators-for-Template-Validation)
