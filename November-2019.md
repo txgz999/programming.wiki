@@ -1,3 +1,8 @@
+* Maxim Koretskyi, [Here is why you will not find components inside Angular](https://indepth.dev/here-is-why-you-will-not-find-components-inside-angular/)
+* redux.js.org, [The official Redux style guide](https://redux.js.org/style-guide/style-guide)
+* Chidume Nnamdi, [How to Mock a Backend in Angular using HttpInterceptor](https://blog.bitsrc.io/how-to-mock-a-backend-in-angular-using-httpinterceptor-667794d45e8d)
+* Jon Hilton, [Blazor - Where to put your domain logic](https://jonhilton.net/blazor-architecture/) (Vertical Slice)
+* Damir Arh, [Recommended Asynchronous Pattern in .NET](https://www.dotnetcurry.com/csharp/1517/async-pattern-dotnet)
 * Matthew MacDonald, [A Weekend with Blazor: Running C# in the Web Browser](https://medium.com/young-coder/a-weekend-with-blazor-running-c-in-the-web-browser-6b9439704418)
 * Aaron Gustafson, [Request with Intent: Caching Strategies in the Age of PWAs](https://alistapart.com/article/request-with-intent-caching-strategies-in-the-age-of-pwas/)
 * Erxk Verduin, [Angular Mastery: NgClass & NgStyle](https://blog.angularindepth.com/angular-mastery-ngclass-ngstyle-e972dd580889)
