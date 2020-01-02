@@ -1,3 +1,8 @@
+* Rajadurai C, [Finding Your Way with JavaScript Front-End Frameworks](https://www.syncfusion.com/blogs/post/make-up-with-javascript-front-end-frameworks.aspx)
+* Sanwar Ranwa, [Add Material UI In React Application](https://www.c-sharpcorner.com/article/add-material-ui-in-react-application/)
+* Charles Flatt, [Git Basics With Visual Studio 2019](https://www.softwaremeadows.com/posts/git_basics_with_visual_studio_2019/)
+* Scarlett Rose, [Why is Python Programming a perfect fit for Big Data?](https://towardsdatascience.com/why-is-python-programming-a-perfect-fit-for-big-data-5ac54ee8f95e)
+* Jeremy Morgan, [How Blazor Is Going to Change Web Development](http://geekswithblogs.net/JeremyMorgan/archive/2019/12/29/how-blazor-is-going-to-change-web-development.aspx)
 * Roshan Choudhary, [View Encapsulation In Angular](https://www.codeproject.com/Articles/5254118/View-Encapsulation-In-Angular)
 * Dan Abramov, [What Is JavaScript Made Of?](https://overreacted.io/what-is-javascript-made-of/)
 * Chris Love, [Service Worker Development Best Practices](https://love2dev.com/serviceworker/development-best-practices/)
